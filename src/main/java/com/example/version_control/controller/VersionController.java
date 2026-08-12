@@ -12,9 +12,14 @@ public class VersionController {
     public String saludo(){
         return "Hola a todos - correccion bug 1.1.1";
     }
-
+//xd
     @PostMapping
     public String despedida() {
         return "adios 1.1.0";
+    }
+
+    @GetMapping
+    public String pregunta() {
+        return "¿que pasa?";
     }
 }
