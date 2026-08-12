@@ -20,6 +20,6 @@ public class VersionController {
 
     @GetMapping
     public String pregunta() {
-        return "¿que pasa?";
+        return "¿que pasa hermano?";
     }
 }
