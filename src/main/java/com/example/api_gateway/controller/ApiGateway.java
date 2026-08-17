@@ -1,4 +1,4 @@
-package com.example.version_control.controller;
+package com.example.api_gateway.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/v1")
-public class VersionController {
+public class ApiGateway {
     @GetMapping
     public String saludo(){
         return "Hola a todos - correccion bug 1.1.1";
